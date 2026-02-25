@@ -1,0 +1,5 @@
+FROM julepai/memory-store-migrations:latest
+
+# Overwrite the broken migration files with our patched ones
+COPY extracted_migrations/000007_ann.up.sql /migrations/000007_ann.up.sql
+COPY extracted_migrations/000018_doc_search.up.sql /migrations/000018_doc_search.up.sql

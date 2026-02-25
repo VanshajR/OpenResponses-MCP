@@ -1,0 +1,4 @@
+FROM julepai/agents-api:responses-latest
+
+# Copy the patched model validation script
+COPY agents_api/routers/utils/model_validation.py /app/agents_api/routers/utils/model_validation.py

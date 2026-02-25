@@ -1,0 +1,29 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.env
+
+# ─── Secrets / Keys ───────────────────────────────────────────────────────────
+# NEVER commit the real .env — it contains live API keys
+OpenResponses-Hardened-Runtime/.env
+mcp_openresponses/.env
+*.key
+*.secret
+
+# ─── IDE / OS ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# ─── Docker ───────────────────────────────────────────────────────────────────
+# Docker builds temporary files but don't commit them
+*.log
+
+# ─── Streamlit ────────────────────────────────────────────────────────────────
+.streamlit/
